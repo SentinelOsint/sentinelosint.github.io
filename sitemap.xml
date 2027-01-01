@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sentinelosint.github.io/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://sentinelosint.github.io/look-first/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://sentinelosint.github.io/sentinel/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://sentinelosint.github.io/look-first/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://sentinelosint.github.io/sentinel/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://sentinelosint.github.io/sentinel-guide/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://sentinelosint.github.io/articles/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://sentinelosint.github.io/articles/check-your-date-before-you-meet/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://sentinelosint.github.io/articles/pre-contact-checklist-investigators/</loc><lastmod>2027-01-01</lastmod></url>
 </urlset>
